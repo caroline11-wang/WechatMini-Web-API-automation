@@ -1,0 +1,27 @@
+[32mINFO    [0m ui.features.steps.lantern_hq_steps:lantern_hq_steps.py:16 Using Lantern login URL: https://lantern.ppd.nexttao.com/retail-mgmt-ui/login
+[32mINFO    [0m ui.features.steps.lantern_hq_steps:lantern_hq_steps.py:23 Wait for user manual logging in and entering HQ space
+[32mINFO    [0m ui.services.lantern_login_flow:lantern_login_flow.py:16 Opening Lantern login page: https://lantern.ppd.nexttao.com/retail-mgmt-ui/login
+[32mINFO    [0m ui.actionlayer.navigation:navigation.py:9 Navigating to URL: https://lantern.ppd.nexttao.com/retail-mgmt-ui/login
+[32mINFO    [0m ui.actionlayer.waits:waits.py:8 Waiting for locator to be visible: text=WeCom Omni Service
+[32mINFO    [0m ui.services.lantern_login_flow:lantern_login_flow.py:20 Starting login flow
+[32mINFO    [0m ui.actionlayer.waits:waits.py:8 Waiting for locator to be visible: iframe
+[32mINFO    [0m ui.actionlayer.waits:waits.py:8 Waiting for locator to be visible: text=/扫码登录|扫码/
+[32mINFO    [0m ui.actionlayer.waits:waits.py:8 Waiting for locator to be visible: text=请选择您要访问的空间
+[32mINFO    [0m ui.services.lantern_login_flow:lantern_login_flow.py:24 Selecting space: 总部运营
+[32mINFO    [0m ui.actionlayer.waits:waits.py:8 Waiting for locator to be visible: text=请选择您要访问的空间
+[32mINFO    [0m ui.actionlayer.waits:waits.py:8 Waiting for locator to be visible: text=请选择您要访问的空间
+[32mINFO    [0m ui.features.steps.lantern_hq_steps:lantern_hq_steps.py:31 Verifying HQ space in URL
+[32mINFO    [0m ui.features.steps.hq_user_query_steps:hq_user_query_steps.py:16 Opening HQ user query page
+[32mINFO    [0m ui.actionlayer.navigation:navigation.py:9 Navigating to URL: https://lantern.ppd.nexttao.com/retail-mgmt-ui/HQ/user-query
+[32mINFO    [0m ui.actionlayer.waits:waits.py:8 Waiting for locator to be visible: text=用户信息查询
+[32mINFO    [0m ui.actionlayer.waits:waits.py:8 Waiting for locator to be visible: main nav >> text=权限管理
+[32mINFO    [0m ui.features.steps.hq_user_query_steps:hq_user_query_steps.py:25 Querying user for dealer: 品牌直营, account: 17317356077
+[32mINFO    [0m ui.services.hq_user_query_flow:hq_user_query_flow.py:26 Selecting dealer: 品牌直营
+[32mINFO    [0m ui.actionlayer.selects:selects.py:14 Opening dropdown: xpath=//span[normalize-space()='请选择经销商']/ancestor::div[contains(@class,'ant-select-selector')][1]
+[32mINFO    [0m ui.services.hq_user_query_flow:hq_user_query_flow.py:28 Entering WeCom account: 17317356077
+[32mINFO    [0m ui.actionlayer.inputs:inputs.py:8 Filling locator: input[placeholder='请输入企微账号']
+[32mINFO    [0m ui.services.hq_user_query_flow:hq_user_query_flow.py:30 Submitting user query
+[32mINFO    [0m ui.actionlayer.buttons:buttons.py:8 Clicking locator: button:has-text('查询')
+[32mINFO    [0m ui.features.steps.hq_user_query_steps:hq_user_query_steps.py:33 Verifying HQ user query page is visible
+[32mINFO    [0m ui.actionlayer.waits:waits.py:8 Waiting for locator to be visible: text=用户信息查询
+[32mINFO    [0m ui.actionlayer.waits:waits.py:8 Waiting for locator to be visible: main nav >> text=权限管理

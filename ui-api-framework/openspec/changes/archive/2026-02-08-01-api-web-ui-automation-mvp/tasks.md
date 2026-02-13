@@ -1,0 +1,52 @@
+## 1. Specification
+- [x] 1.1 Draft capability spec under `specs/web-ui-automation-test/spec.md`.
+- [x] 1.2 Draft change spec under `changes/01-web-ui-automation-mvp/specs/web-ui-automation-test/spec.md`.
+- [x] 1.3 Run `openspec validate 01-web-ui-automation-mvp --strict` and address issues.
+
+## 2. Scaffolding Checklist
+- [x] 2.1 Define layered directory layout (actionlayer, pageobjects, services, features, tests).
+	- `core/` shared utilities: config, data, logging, assertions, reporting.
+	- `ui/actionlayer/` low-level Playwright helpers per widget (buttons, inputs, waits).
+	- `ui/pageobjects/` page/component objects with locators and intent methods.
+	- `ui/services/` business flows spanning multiple pages.
+	- `ui/features/` Gherkin feature files and `ui/features/steps/` step definitions.
+	- `ui/tests/` pytest fixtures and Playwright browser/page setup.
+- [x] 2.2 Define BDD execution entry points and step-definition structure.
+	- Use `pytest-bdd` with `ui/features/*.feature` and `ui/features/steps/*.py`.
+	- Steps call service/page methods (no direct Playwright calls).
+	- `ui/tests/conftest.py` provides fixtures: `browser`, `page`, and flow objects.
+	- Tag scenarios with markers (`@smoke`, `@regression`) and run via `pytest -m`.
+- [x] 2.3 Define Allure reporting hooks and failure artifact capture approach.
+	- Add `@allure.step` to action/service methods for traceability.
+	- In pytest hooks/fixtures, capture screenshot on failure and attach with `allure.attach.file`.
+	- Store results under `artifacts/allure` and generate report to `reports/allure`.
+- [x] 2.4 Generate core scaffold folders and placeholders.
+	- Create `core/config`, `core/data`, `core/logging`, `core/assertions`, `core/reporting` with `__init__.py`.
+	- Add baseline config loader (env/.env) in `core/config`.
+- [x] 2.5 Generate UI action helpers.
+	- Add `ui/actionlayer/buttons.py`, `ui/actionlayer/inputs.py`, `ui/actionlayer/waits.py` with Playwright wrappers.
+	- Ensure helpers emit logs and are Allure-step annotated.
+- [x] 2.6 Generate UI page object and service templates.
+	- Add `ui/pageobjects/login_page.py` and `ui/pageobjects/place_order_page.py` with locators and intent methods.
+	- Add `ui/services/login_and_place_order.py` orchestrating the flow.
+- [x] 2.7 Generate BDD features and steps.
+	- Add `ui/features/login.feature` with @smoke scenario.
+	- Add `ui/features/steps/login_steps.py` that calls service/page methods.
+- [x] 2.8 Generate pytest fixtures and hooks.
+	- Add `ui/tests/conftest.py` for Playwright browser/page fixtures.
+	- Capture screenshots on failure and attach to Allure in hooks/fixtures.
+- [x] 2.9 Generate API scaffold folders and placeholders.
+	- Create `api/actionlayer`, `api/services`, `api/tasks`, `api/features/steps`, `api/tests` with `__init__.py`.
+- [x] 2.10 Generate API action helpers and services.
+	- Add `api/actionlayer/http.py` for HTTP methods with logging and Allure steps.
+	- Add `api/services/order_service.py` that composes action calls.
+- [x] 2.11 Generate API BDD features and steps.
+	- Add `api/features/order_api.feature` and `api/features/steps/order_api_steps.py`.
+- [x] 2.12 Generate API task CLI and fixtures.
+	- Add `api/tasks/cli.py` (JSON in/out) for data setup.
+	- Add `api/tests/conftest.py` with payload and context fixtures.
+
+## 3. Completion
+- [x] 3.1 Update tasks to complete only after validation.
+- [x] 3.2 Add UI smoke test for login URL navigation.
+- [x] 3.3 Add API smoke test for login URL status 200.

@@ -1,0 +1,2 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"/Users/cncarowa/Documents/github/lantern-ui-automation/ui-api-framework/ui/features/lantern_hq_bind_unbind_sa.feature: Login and enter HQ space","38224","Login and enter HQ space","ui.tests","2026-02-09","broken","2026-02-09","","test_lantern_hq_bind_unbind_sa","",""

@@ -1,0 +1,1 @@
+{"39dd5c1d3cecce5f431e0b59bebad878":{"statistic":{"failed":0,"broken":1,"skipped":0,"passed":0,"unknown":0,"total":1},"items":[{"uid":"3b2fd8f181c9dadb","status":"broken","statusDetails":"ValueError: Option not found in dropdown: 品牌直营","time":{"start":1770603073533,"stop":1770603111757,"duration":38224}}]}}

@@ -1,0 +1,74 @@
+[     565ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://lantern.ppd.nexttao.com/favicon.ico:0
+[    1227ms] [WARNING] 【企业微信提醒】业务使用的 @wecom/jssdk 登录SDK版本过低，无法使用快速登录能力，请开发者参考文档升级适配 https://developer.work.weixin.qq.com/document/60094 @ https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:0
+[    1229ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:50000/checkLoginState:0
+[    1229ms] [ERROR] [wecom-desktop/request] http://127.0.0.1:50000/checkLoginState error TypeError: Failed to fetch
+    at window.fetch.window.fetch (https://wwcdn.weixin.qq.com/node/wwopen/wwopenmng/mono/bootstrap-aegis/179.028da09aa2d587038d50.js:1:38156)
+    at window.fetch.window.fetch (https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/271.05d2ad6ba94187a23a56.js:1:39416)
+    at https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:141340
+    at https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:140625
+    at Object.next (https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:140730)
+    at h (https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:139377)
+    at a (https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:141754)
+    at https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:141813
+    at new Promise (<anonymous>)
+    at y (https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:141695) @ https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:0
+[    1230ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:50001/checkLoginState:0
+[    1230ms] [ERROR] [wecom-desktop/request] http://127.0.0.1:50001/checkLoginState error TypeError: Failed to fetch
+    at window.fetch.window.fetch (https://wwcdn.weixin.qq.com/node/wwopen/wwopenmng/mono/bootstrap-aegis/179.028da09aa2d587038d50.js:1:38156)
+    at window.fetch.window.fetch (https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/271.05d2ad6ba94187a23a56.js:1:39416)
+    at https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:141340
+    at https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:140625
+    at Object.next (https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:140730)
+    at h (https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:139377)
+    at a (https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:141754)
+    at https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:141813
+    at new Promise (<anonymous>)
+    at y (https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:141695) @ https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:0
+[    1230ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:50002/checkLoginState:0
+[    1230ms] [ERROR] [wecom-desktop/request] http://127.0.0.1:50002/checkLoginState error TypeError: Failed to fetch
+    at window.fetch.window.fetch (https://wwcdn.weixin.qq.com/node/wwopen/wwopenmng/mono/bootstrap-aegis/179.028da09aa2d587038d50.js:1:38156)
+    at window.fetch.window.fetch (https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/271.05d2ad6ba94187a23a56.js:1:39416)
+    at https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:141340
+    at https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:140625
+    at Object.next (https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:140730)
+    at h (https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:139377)
+    at a (https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:141754)
+    at https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:141813
+    at new Promise (<anonymous>)
+    at y (https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:141695) @ https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:0
+[    1292ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://localhost.work.weixin.qq.com:50010/checkLoginState:0
+[    1292ms] [ERROR] [wecom-desktop/request] https://localhost.work.weixin.qq.com:50010/checkLoginState error TypeError: Failed to fetch
+    at window.fetch.window.fetch (https://wwcdn.weixin.qq.com/node/wwopen/wwopenmng/mono/bootstrap-aegis/179.028da09aa2d587038d50.js:1:38156)
+    at window.fetch.window.fetch (https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/271.05d2ad6ba94187a23a56.js:1:39416)
+    at https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:141340
+    at https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:140625
+    at Object.next (https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:140730)
+    at h (https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:139377)
+    at a (https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:141754)
+    at https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:141813
+    at new Promise (<anonymous>)
+    at y (https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:141695) @ https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:0
+[    1292ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://localhost.work.weixin.qq.com:50011/checkLoginState:0
+[    1293ms] [ERROR] [wecom-desktop/request] https://localhost.work.weixin.qq.com:50011/checkLoginState error TypeError: Failed to fetch
+    at window.fetch.window.fetch (https://wwcdn.weixin.qq.com/node/wwopen/wwopenmng/mono/bootstrap-aegis/179.028da09aa2d587038d50.js:1:38156)
+    at window.fetch.window.fetch (https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/271.05d2ad6ba94187a23a56.js:1:39416)
+    at https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:141340
+    at https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:140625
+    at Object.next (https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:140730)
+    at h (https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:139377)
+    at a (https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:141754)
+    at https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:141813
+    at new Promise (<anonymous>)
+    at y (https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:141695) @ https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:0
+[    1293ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://localhost.work.weixin.qq.com:50012/checkLoginState:0
+[    1293ms] [ERROR] [wecom-desktop/request] https://localhost.work.weixin.qq.com:50012/checkLoginState error TypeError: Failed to fetch
+    at window.fetch.window.fetch (https://wwcdn.weixin.qq.com/node/wwopen/wwopenmng/mono/bootstrap-aegis/179.028da09aa2d587038d50.js:1:38156)
+    at window.fetch.window.fetch (https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/271.05d2ad6ba94187a23a56.js:1:39416)
+    at https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:141340
+    at https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:140625
+    at Object.next (https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:140730)
+    at h (https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:139377)
+    at a (https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:141754)
+    at https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:141813
+    at new Promise (<anonymous>)
+    at y (https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:1:141695) @ https://wwcdn.weixin.qq.com/node/wwlogin/wwlogin/mono/ww-sso-login/435.520353fcab7e7ee045a6.js:0

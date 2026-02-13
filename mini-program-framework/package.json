@@ -1,0 +1,20 @@
+{
+  "name": "mini-program-framework",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test:mini": "cucumber-js --require-module ts-node/register --require \"mini/features/steps/**/*.ts\" --require \"mini/tests/hooks.ts\""
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.8.0",
+    "@types/node": "^20.11.30",
+    "allure-cucumberjs": "^2.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "miniprogram-automator": "^0.12.1"
+  }
+}
